@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Music Player</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#0f172a;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:420px;
+    background:#1e293b;
+    padding:25px;
+    border-radius:22px;
+    color:white;
+    text-align:center;
+    box-shadow:0 0 25px rgba(0,0,0,0.4);
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+img{
+    width:100%;
+    border-radius:16px;
+    margin-top:10px;
+}
+
+audio{
+    width:100%;
+    margin-top:20px;
+}
+
+.buttons{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+}
+
+button{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    background:#22c55e;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#16a34a;
+}
+
+.info{
+    margin-top:20px;
+    background:#334155;
+    padding:15px;
+    border-radius:12px;
+    line-height:1.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>🎵 AI Music Player</h2>
+
+    <img src="https://picsum.photos/400/300" alt="cover">
+
+    <audio id="audio" controls>
+
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+
+    </audio>
+
+    <div class="buttons">
+
+        <button onclick="playMusic()">Play</button>
+        <button onclick="pauseMusic()">Pause</button>
+
+    </div>
+
+    <div class="info">
+
+        🎧 Simple music player (demo version)
+
+    </div>
+
+</div>
+
+<script>
+
+let audio =
+document.getElementById("audio");
+
+function playMusic(){
+    audio.play();
+}
+
+function pauseMusic(){
+    audio.pause();
+}
+
+</script>
+
+</body>
+</html>+
